@@ -55,6 +55,7 @@ h1 {
     background-color: #fff9f3;
     border: none;
     border-radius: 1rem;
+    max-width: 500px;
 }
 
 .todo-container {
